@@ -59,6 +59,11 @@ nav {
 	flex-wrap: wrap;
 }
 
+nav a {
+	display: inline-block;
+	transition: transform 0.15s ease-out;
+}
+
 a {
 	color: var(--accent);
 	text-decoration: none;

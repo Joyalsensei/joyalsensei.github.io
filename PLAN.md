@@ -14,11 +14,11 @@ Built by hand, one layer at a time. The point is that you can explain every line
 
 > **Update this section at the end of every session.** It's the first thing to read next time.
 
-      - **Current step:** 8 — Deploy
-- **Last session:** 11 Dec 2026 — steps 2–7 done: structure fixed, hero entrance + stagger, card hover lift, scroll reveals via `IntersectionObserver` in `script.js`, link hover + focus ring, fluid `clamp()` heading, accent darkened to `#c2411c` for contrast (4.8:1), reduced-motion guard
-- **Next action:** push to `joyalsensei.github.io` and turn on Pages
+      - **Current step:** 10 — optional polish (nothing required)
+- **Last session:** 11 Dec 2026 — steps 2–9 done. **Site is live at `https://joyalsensei.github.io/`**, verified: hero, About, Projects heading, three cards, Contact all render. Repo `Joyalsensei/joyalsensei.github.io` (public, default branch `main`), 4 commits, local and remote in sync.
+- **Next action:** none required. Optional: LinkedIn/resume link in Contact, merge the duplicate `h1` rules, or step 10 extras.
 - **Open questions:** do you want LinkedIn or a resume PDF link added to Contact?
-- **Bugs flagged:** none open. Note: `style.css` has three separate `h1` rules (works, but merge them for tidiness)
+- **Bugs flagged:** none open. Fixed this session: `</main>` scope, missing `#` in `a:hover`, `querySelecotAll` typo (this one hid every section), `8vm` → `8vw`, missing `Projects` heading, mangled git remote URL, pull conflicts.
 
 ---
 
@@ -62,8 +62,8 @@ Every one of those would hide the thing you're trying to learn.
 | 5 | Motion layer 1 — CSS transitions & keyframes | 60 min | ✅ done 11 Dec |
 | 6 | Motion layer 2 — scroll reveals + the library | 60 min | ✅ done 11 Dec |
 | 7 | Responsive + accessibility pass | 45 min | ✅ done 11 Dec |
-| 8 | Deploy → live URL | 45 min | 🔄 next |
-| 9 | Git basics (init, commit, push) | 45 min | ⬜ |
+| 8 | Deploy → live URL | 45 min | ✅ done 11 Dec |
+| 9 | Git basics (init, commit, push) | 45 min | ✅ done 11 Dec |
 | 10 | Polish & extras | open-ended | ⬜ |
 
 ---

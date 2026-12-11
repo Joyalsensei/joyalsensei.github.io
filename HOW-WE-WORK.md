@@ -78,6 +78,10 @@ Fill in a row after each lesson. This is your revision sheet, not mine.
 | # | Lesson | Date | What I can now explain in my own words | Still shaky |
 | --- | --- | --- | --- | --- |
 | 1 | HTML skeleton | 11 Dec 2026 | | |
+| 2 | CSS: selectors, cascade, animation, `clamp()`, media queries | 11 Dec 2026 | | |
+| 3 | JS: `querySelectorAll`, `IntersectionObserver`, classes toggled by code | 11 Dec 2026 | | |
+| 4 | Deploy: GitHub Pages, repo naming (`.github.io`), branch = source | 11 Dec 2026 | | |
+| 5 | Git: init, stage, commit, remote, pull, merge conflicts | 11 Dec 2026 | | |
 
 ## What's being tracked where
 
