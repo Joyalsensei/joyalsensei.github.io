@@ -1,0 +1,97 @@
+:root {
+	--accent:#c2411c;
+
+}
+
+h1 {
+	color: var(--accent);
+}
+
+h1 {
+	animation: fadeUp 0.6s ease-out;
+}
+
+header p {
+	animation: fadeUp 0.6s ease-out 0.15s both;
+}
+body {
+	font-family: system-ui;
+	background-color: #f7f7f7;
+	max-width: 700px;
+	margin: 0 auto;
+	padding: 40px 20px;
+	color: #1a1a1a;
+	line-height: 1.6;
+	padding-top: 1rem;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+h1 {
+	font-size: clamp(2rem, 8vw, 3rem);
+}
+
+h2 {
+	font-size: 1.5rem;
+}
+
+section {
+	margin: 4rem 0;
+}
+
+section {
+	opacity: 0;
+	transform: translateY(20px);
+	transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+section.is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+nav {
+	display: flex;
+	gap: 1rem;
+	padding: 1.5rem 0;
+	flex-wrap: wrap;
+}
+
+a {
+	color: var(--accent);
+	text-decoration: none;
+	transition: color 0.2s;
+}
+
+a:hover {
+	color: #9c3415;
+}
+
+a:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset:3px ;
+}
+
+.project {
+	border: 1px solid #d4d4d4;
+	padding: 1rem;
+	border-radius: 6px;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+@keyframes fadeUp {
+	from { opacity:0 ; transform: translateY(20px);}
+	to { opacity:1; transform:translateY(0); }
+}
+
+@media (prefers-reduced-motion : reduce) {
+	h1,header p,.project { animation:none; transition:none; }
+	section { opacity:1 ; transform: none; transition: none;}
+}
